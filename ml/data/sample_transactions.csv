@@ -1,0 +1,6 @@
+user_id,txn_count,avg_txn_amount,days_active,label
+u1,30,250.0,365,1
+u2,3,1200.0,30,0
+u3,10,500.0,200,1
+u4,1,50000.0,5,0
+u5,15,300.0,120,1
